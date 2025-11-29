@@ -1,0 +1,33 @@
+Proyecto UASD
+
+Instalacion de dependencias necesarias para el backend
+- npm install
+    express
+    corse
+    bcrypt 
+    dotenv
+    jsonwebtoken 
+    sequelize
+    mssql
+- npm install typescript --save-dev
+- npm install nodemon --save-dev
+- npm i --save-dev @types/cors
+
+Inicializar el tsconfig.json
+- npx tsc --init
+
+Habilitar en el tsconfig.json
+- "outDir:" "./dist"
+
+Generar o crear carpeta dist
+- npx tsc
+
+Ejecutar el archivo index o server
+- node dist/index.js
+
+Crear archivo de typescript en tiempo real
+- npx tsc -watch
+
+Para usar algunas de estas dependencias en typescript:
+- npm i --save-dev @types/node @types/express @types/cors @types/bcrypt @types/jsonwebtoken
+
